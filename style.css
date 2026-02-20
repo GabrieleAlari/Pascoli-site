@@ -1,0 +1,53 @@
+:root {
+    --sage: #7D8C71;
+    --cream: #F5F2ED;
+    --terracotta: #B36A5E;
+    --earth: #4A3728;
+    --moss: #3E4C33;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--earth);
+    font-family: 'Cormorant Garamond', serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+.font-display { font-family: 'Playfair Display', serif; }
+.font-sans { font-family: 'Inter', sans-serif; }
+
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.text-terracotta { color: var(--terracotta); }
+.bg-terracotta { background-color: var(--terracotta); }
+.text-moss { color: var(--moss); }
+.bg-moss { background-color: var(--moss); }
+.bg-sage { background-color: var(--sage); }
+.border-moss { border-color: var(--moss); }
+
+.timeline-dot:hover {
+    transform: scale(1.2) rotate(5deg);
+    box-shadow: 0 0 20px rgba(125, 140, 113, 0.4);
+}
+
+[x-cloak] { display: none !important; }
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--moss);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--terracotta);
+}

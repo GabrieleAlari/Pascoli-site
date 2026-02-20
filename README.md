@@ -1,20 +1,30 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Giovanni Pascoli - Progetto Didattico
 
-# Run and deploy your AI Studio app
+Questo sito è stato creato per un'interrogazione di italiano su Giovanni Pascoli. Include sezioni sulla vita, la visione del mondo, la politica, la poetica del fanciullino e un'analisi interattiva de "Il Gelsomino Notturno".
 
-This contains everything you need to run your app locally.
+## Come pubblicare su GitHub Pages
 
-View your app in AI Studio: https://ai.studio/apps/11ca4594-2bba-4731-b8be-1e3a97ff3ce5
+1. **Crea un repository su GitHub** e carica tutti i file del progetto.
+2. **Installa le dipendenze** (se non lo hai già fatto):
+   ```bash
+   npm install
+   ```
+3. **Esegui il deploy**:
+   ```bash
+   npm run deploy
+   ```
+   Questo comando creerà una versione ottimizzata nella cartella `dist` e la caricherà automaticamente sul ramo `gh-pages` del tuo repository.
 
-## Run Locally
+4. **Configura GitHub**:
+   - Vai nelle **Settings** del tuo repository su GitHub.
+   - Clicca su **Pages** nella barra laterale sinistra.
+   - Sotto **Build and deployment > Branch**, seleziona `gh-pages` e la cartella `/(root)`.
+   - Clicca su **Save**.
 
-**Prerequisites:**  Node.js
+Il tuo sito sarà online all'indirizzo: `https://<tuo-username>.github.io/<nome-repo>/`
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Tecnologie utilizzate
+- React + Vite
+- Tailwind CSS
+- Motion (Framer Motion)
+- Lucide React
